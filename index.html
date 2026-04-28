@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Basics</title>
+    <!-- Linking our external CSS file -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Link to google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Playwrite Norge & Alfa Slab One fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Playwrite+NO:wght@100..400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Useful hotkeys -->
+    <!-- 
+     ctrl + s         = save
+     ctrl + z         = undo
+     ctrl + shift + z = redo
+      -->
+
+    <!-- internal CSS -->
+    <style>
+      h2 {
+        color: darkgreen;
+      }
+
+      button {
+        background-color: purple;
+      }
+
+      h2 {
+        color: chartreuse;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- inline CSS -->
+    <h1 style="color: darkred; text-decoration: underline">CSS Basics</h1>
+
+    <h2 style="color: darkblue">Example heading</h2>
+
+    <h2>My first styled page</h2>
+
+    <p>CSS is used to control how a web page looks.</p>
+
+    <p>HTML gives the page structure, CSS gives the page style.</p>
+
+    <button>Click me!</button>
+    <button>Click me!</button>
+
+    <div>
+      <h2>About this page</h2>
+      <p>This content is inside a div.</p>
+      <button>Another button</button>
+    </div>
+
+    <h2>Things CSS can change</h2>
+
+    <ul>
+      <li>Text Color</li>
+      <li>Background Color</li>
+      <li>Font-Size</li>
+      <li class="color-crimson" id="ariel">Font-Family</li>
+      <li>Spacing</li>
+      <li>Borders</li>
+    </ul>
+
+    <!-- classes and ID's -->
+    <section>
+      <h2 class="color-crimson">Classes and ID's</h2>
+      <p class="color-crimson">
+        We can use Classes to target multiple elements on our page.
+      </p>
+      <p class="color-crimson">
+        We can use ID's to target a specific element on the page
+      </p>
+    </section>
+  </body>
+</html>

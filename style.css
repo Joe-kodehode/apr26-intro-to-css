@@ -1,0 +1,81 @@
+/* This is our external stylesheet
+
+CSS Syntax:
+
+selector {
+  property: value
+}
+
+*/
+
+/* Specificty means that giving css to specific elements takes priority over generic targeting. Our h1 gets its own font rather than copying what the body passes down */
+
+body {
+  font-family: "Playwrite NO";
+}
+
+h1 {
+  font-family: "Alfa Slab One";
+}
+
+/* Code is read from top to bottom. If elements have the same specificty, the lower one will overwrite the higher. */
+p {
+  color: fuchsia;
+}
+
+p {
+  color: cornflowerblue;
+  line-height: 1.5;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h2 {
+  color: goldenrod;
+  border: dotted green 3px;
+  border-radius: 10px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+
+button:hover {
+  background-color: blueviolet;
+  border: 1px solid black;
+  box-shadow: 4px 4px 5px grey;
+  opacity: 0.8;
+}
+
+p:hover {
+  text-decoration: underline;
+}
+
+div {
+  background-color: rgb(227, 227, 227);
+  border: 2px solid lightblue;
+  border-radius: 10px;
+  height: 50px;
+  width: 400px;
+  overflow: hidden;
+}
+
+li {
+  font-family: "alfa slab one";
+}
+
+/* Classes */
+/* We use classes when we want to style multiple elements the same, but not EVERY element of that type */
+/* CSS given with a class has higher specificity than targeting a generic element, for example p */
+.color-crimson {
+  color: crimson;
+}
+
+/* ID's */
+/* Like classes but MUST be unique! Only one one of each id in the html! */
+#ariel {
+  font-family: ariel;
+}
